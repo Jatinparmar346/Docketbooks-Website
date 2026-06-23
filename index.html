@@ -1,0 +1,1305 @@
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Docket Accounting &amp; Bookkeeping | Remote Back-Office Support for US CPAs</title>
+<meta name="description" content="Docket Accounting provides remote accounting &amp; bookkeeping support to US CPAs and accountants. Expert in QuickBooks, Xero, Zoho, and FreshBooks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1a2b5e;
+    --gold: #c9a227;
+    --gold-light: #e8c55a;
+    --gold-pale: #fdf6e3;
+    --navy-light: #2d4080;
+    --navy-pale: #eef1fa;
+    --white: #ffffff;
+    --gray-100: #f8f9fa;
+    --gray-200: #e9ecef;
+    --gray-400: #ced4da;
+    --gray-600: #6c757d;
+    --gray-800: #343a40;
+    --text: #1a1a2e;
+    --radius: 10px;
+    --radius-lg: 18px;
+    --shadow: 0 4px 24px rgba(26,43,94,0.10);
+    --shadow-lg: 0 8px 40px rgba(26,43,94,0.15);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; color: var(--text); background: #fff; }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 1000;
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(8px);
+    border-bottom: 1.5px solid var(--gold);
+    padding: 0 5%;
+  }
+  .nav-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+  }
+  .nav-logo img { height: 46px; }
+  .nav-links { display: flex; gap: 6px; align-items: center; }
+  .nav-links a, .nav-links .dropdown-trigger {
+    color: var(--navy); font-size: 14px; font-weight: 500;
+    padding: 8px 14px; border-radius: 8px;
+    text-decoration: none; transition: all .2s;
+    background: none; border: none; cursor: pointer;
+    font-family: inherit;
+  }
+  .nav-links a:hover, .nav-links .dropdown-trigger:hover {
+    background: var(--navy-pale); color: var(--gold);
+  }
+  .nav-links a.active { color: var(--gold); }
+  .dropdown { position: relative; }
+  .dropdown-menu {
+    position: absolute; top: 110%; left: 0;
+    background: white; border-radius: var(--radius);
+    box-shadow: var(--shadow-lg); border: 1px solid var(--gray-200);
+    min-width: 180px; padding: 8px;
+    opacity: 0; pointer-events: none;
+    transform: translateY(-8px); transition: all .2s;
+  }
+  .dropdown:hover .dropdown-menu { opacity: 1; pointer-events: all; transform: translateY(0); }
+  .dropdown-menu a {
+    display: block; padding: 9px 14px !important;
+    font-size: 14px; color: var(--navy) !important;
+    border-radius: 7px; text-decoration: none;
+  }
+  .dropdown-menu a:hover { background: var(--gold-pale); color: var(--gold) !important; }
+  .nav-cta {
+    background: var(--navy) !important; color: white !important;
+    padding: 9px 20px !important; border-radius: 8px !important;
+    font-weight: 600 !important; font-size: 14px !important;
+    transition: all .2s !important;
+  }
+  .nav-cta:hover { background: var(--gold) !important; color: white !important; transform: translateY(-1px); }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
+  .hamburger span { width: 24px; height: 2px; background: var(--navy); border-radius: 2px; transition: all .3s; }
+  .mobile-nav {
+    display: none; position: fixed; top: 70px; left: 0; right: 0; bottom: 0;
+    background: white; z-index: 999; padding: 30px 5%; overflow-y: auto;
+    flex-direction: column; gap: 4px;
+  }
+  .mobile-nav.open { display: flex; }
+  .mobile-nav a, .mobile-nav button {
+    padding: 14px 16px; font-size: 16px; font-weight: 500;
+    color: var(--navy); text-decoration: none; border: none;
+    background: none; cursor: pointer; font-family: inherit;
+    border-radius: 10px; text-align: left;
+  }
+  .mobile-nav a:hover, .mobile-nav button:hover { background: var(--navy-pale); }
+  .mobile-nav .m-sub { font-size: 14px; padding-left: 28px; color: var(--gray-600); }
+  .mobile-nav .m-cta {
+    background: var(--navy); color: white; text-align: center;
+    border-radius: 10px; margin-top: 12px;
+  }
+
+  /* ── SECTIONS ── */
+  section { scroll-margin-top: 70px; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 5%; }
+  .section-label {
+    display: inline-block;
+    background: var(--gold-pale); color: var(--gold);
+    font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+    padding: 5px 14px; border-radius: 20px; margin-bottom: 14px;
+    border: 1px solid var(--gold-light);
+  }
+  h1, h2, h3 { font-family: 'Inter', sans-serif; }
+  .section-title { font-size: clamp(28px, 4vw, 40px); font-weight: 700; color: var(--navy); line-height: 1.2; }
+  .section-sub { font-size: 17px; color: var(--gray-600); line-height: 1.7; margin-top: 12px; }
+  .gold-line {
+    width: 50px; height: 3px; background: var(--gold);
+    border-radius: 3px; margin: 14px 0;
+  }
+
+  /* ── HERO ── */
+  #home {
+    background: linear-gradient(135deg, var(--navy) 0%, #0f1d45 60%, #1a3070 100%);
+    position: relative; overflow: hidden; padding: 100px 5% 80px;
+    min-height: 88vh; display: flex; align-items: center;
+  }
+  #home::before {
+    content: ''; position: absolute; top: -100px; right: -100px;
+    width: 550px; height: 550px;
+    background: radial-gradient(circle, rgba(201,162,39,0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  #home::after {
+    content: ''; position: absolute; bottom: -80px; left: -60px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(201,162,39,0.10) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; width: 100%; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(201,162,39,0.15); border: 1px solid rgba(201,162,39,0.4);
+    color: var(--gold-light); font-size: 13px; font-weight: 600;
+    padding: 6px 16px; border-radius: 20px; margin-bottom: 20px;
+  }
+  .hero-badge::before { content: '●'; font-size: 8px; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1}50%{opacity:.3} }
+  .hero-title { font-size: clamp(32px, 4.5vw, 54px); font-weight: 800; color: white; line-height: 1.15; margin-bottom: 20px; }
+  .hero-title span { color: var(--gold-light); }
+  .hero-desc { font-size: 17px; color: rgba(255,255,255,0.78); line-height: 1.7; margin-bottom: 32px; }
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--gold); color: var(--navy);
+    padding: 14px 30px; border-radius: 10px;
+    font-weight: 700; font-size: 15px; text-decoration: none;
+    transition: all .2s; display: inline-block;
+    border: none; cursor: pointer; font-family: inherit;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 6px 24px rgba(201,162,39,0.4); }
+  .btn-outline-white {
+    background: transparent; color: white;
+    border: 2px solid rgba(255,255,255,0.4);
+    padding: 14px 30px; border-radius: 10px;
+    font-weight: 600; font-size: 15px; text-decoration: none;
+    transition: all .2s; display: inline-block;
+  }
+  .btn-outline-white:hover { border-color: white; background: rgba(255,255,255,0.1); }
+  .hero-stats { display: flex; gap: 30px; margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.12); }
+  .hero-stat-num { font-size: 26px; font-weight: 800; color: var(--gold-light); }
+  .hero-stat-label { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 2px; }
+  .hero-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,162,39,0.25);
+    border-radius: var(--radius-lg);
+    padding: 30px; backdrop-filter: blur(10px);
+  }
+  .hero-card-title { color: var(--gold-light); font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 18px; }
+  .service-pill {
+    display: inline-block; margin: 5px 4px;
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.85); font-size: 13px;
+    padding: 7px 14px; border-radius: 20px; font-weight: 500;
+    transition: all .2s; cursor: default;
+  }
+  .service-pill:hover { background: rgba(201,162,39,0.2); border-color: rgba(201,162,39,0.5); color: var(--gold-light); }
+
+  /* ── TRUST BAR ── */
+  .trust-bar { background: var(--navy-pale); border-bottom: 1px solid var(--gray-200); padding: 22px 5%; }
+  .trust-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .trust-item { display: flex; align-items: center; gap: 10px; color: var(--navy); font-size: 14px; font-weight: 600; }
+  .trust-icon { width: 36px; height: 36px; background: var(--gold); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+  .trust-divider { width: 1px; height: 30px; background: var(--gray-400); }
+
+  /* ── SOFTWARE SECTION ── */
+  #software { padding: 80px 5%; background: white; }
+  .software-header { text-align: center; max-width: 600px; margin: 0 auto 50px; }
+  .software-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px,1fr)); gap: 20px; max-width: 1000px; margin: 0 auto; }
+  .software-card {
+    border: 1.5px solid var(--gray-200); border-radius: var(--radius-lg);
+    padding: 30px 24px; text-align: center; transition: all .3s;
+    background: white; position: relative; overflow: hidden;
+  }
+  .software-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: var(--gold); transform: scaleX(0); transition: transform .3s;
+  }
+  .software-card:hover { border-color: var(--gold); box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+  .software-card:hover::before { transform: scaleX(1); }
+  .sw-logo {
+    width: 72px; height: 72px; border-radius: 14px; margin: 0 auto 16px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; font-weight: 800;
+  }
+  .sw-logo.qb { background: #2CA01C; color: white; }
+  .sw-logo.xero { background: #13B5EA; color: white; }
+  .sw-logo.zoho { background: #E42527; color: white; }
+  .sw-logo.fresh { background: #0075DD; color: white; }
+  .sw-logo.sage { background: #00D639; color: #1a1a1a; }
+  .sw-logo.wave { background: #1CAFF6; color: white; }
+  .sw-name { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+  .sw-badge { display: inline-block; background: var(--gold-pale); color: var(--gold); font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px; border: 1px solid var(--gold-light); }
+  .sw-desc { font-size: 13px; color: var(--gray-600); margin-top: 10px; line-height: 1.5; }
+
+  /* ── SERVICES ── */
+  #services { padding: 90px 5%; background: var(--gray-100); }
+  .services-header { max-width: 560px; margin-bottom: 50px; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap: 20px; }
+  .service-card {
+    background: white; border-radius: var(--radius-lg);
+    border: 1.5px solid var(--gray-200); padding: 28px;
+    transition: all .3s; cursor: default;
+  }
+  .service-card:hover { border-color: var(--gold); box-shadow: var(--shadow); transform: translateY(-3px); }
+  .service-icon {
+    width: 52px; height: 52px; border-radius: 12px;
+    background: var(--navy-pale); display: flex; align-items: center; justify-content: center;
+    font-size: 24px; margin-bottom: 16px; transition: background .3s;
+  }
+  .service-card:hover .service-icon { background: var(--gold-pale); }
+  .service-name { font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .service-desc { font-size: 14px; color: var(--gray-600); line-height: 1.6; }
+  .service-tag { display: inline-block; margin-top: 12px; font-size: 12px; font-weight: 600; color: var(--gold); background: var(--gold-pale); padding: 3px 10px; border-radius: 10px; }
+
+  /* ── WHY US / ABOUT ── */
+  #about { padding: 90px 5%; background: white; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .about-visual {
+    background: linear-gradient(135deg, var(--navy) 0%, #0f1d45 100%);
+    border-radius: var(--radius-lg); padding: 40px; position: relative;
+  }
+  .about-visual::after {
+    content: ''; position: absolute; bottom: -15px; right: -15px;
+    width: 80%; height: 80%; border: 2px solid var(--gold); border-radius: var(--radius-lg);
+    z-index: -1;
+  }
+  .about-stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .about-stat-card {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(201,162,39,0.25);
+    border-radius: 12px; padding: 20px; text-align: center;
+  }
+  .about-num { font-size: 32px; font-weight: 800; color: var(--gold-light); }
+  .about-num-label { font-size: 12px; color: rgba(255,255,255,0.65); margin-top: 4px; }
+  .about-quote {
+    background: rgba(201,162,39,0.12); border-left: 3px solid var(--gold);
+    border-radius: 0 10px 10px 0; padding: 16px 20px; margin-top: 20px;
+    color: rgba(255,255,255,0.85); font-size: 14px; font-style: italic; line-height: 1.6;
+  }
+  .why-items { display: flex; flex-direction: column; gap: 18px; margin-top: 30px; }
+  .why-item { display: flex; gap: 16px; align-items: flex-start; }
+  .why-check {
+    width: 42px; height: 42px; min-width: 42px; border-radius: 10px;
+    background: var(--gold-pale); display: flex; align-items: center; justify-content: center;
+    font-size: 18px; border: 1px solid var(--gold-light);
+  }
+  .why-item-title { font-size: 15px; font-weight: 700; color: var(--navy); }
+  .why-item-desc { font-size: 14px; color: var(--gray-600); line-height: 1.5; margin-top: 3px; }
+
+  /* ── PROCESS ── */
+  #process { padding: 80px 5%; background: var(--navy); }
+  .process-header { text-align: center; max-width: 560px; margin: 0 auto 50px; }
+  .process-header .section-title { color: white; }
+  .process-header .section-sub { color: rgba(255,255,255,0.65); }
+  .process-header .section-label { background: rgba(201,162,39,0.15); border-color: rgba(201,162,39,0.4); color: var(--gold-light); }
+  .process-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 0; position: relative; }
+  .process-steps::before {
+    content: ''; position: absolute; top: 40px; left: 15%; right: 15%;
+    height: 2px; background: rgba(201,162,39,0.3);
+    pointer-events: none;
+  }
+  .process-step { text-align: center; padding: 20px; position: relative; }
+  .step-num {
+    width: 80px; height: 80px; border-radius: 50%; margin: 0 auto 20px;
+    background: rgba(201,162,39,0.15); border: 2px solid var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; position: relative; z-index: 1;
+  }
+  .step-title { font-size: 15px; font-weight: 700; color: white; margin-bottom: 8px; }
+  .step-desc { font-size: 13px; color: rgba(255,255,255,0.6); line-height: 1.5; }
+
+  /* ── RESOURCES / BLOG ── */
+  #resources { padding: 90px 5%; background: var(--gray-100); }
+  .resources-header { max-width: 560px; margin-bottom: 50px; }
+  .resource-tabs { display: flex; gap: 8px; margin-bottom: 32px; }
+  .resource-tab {
+    padding: 10px 22px; border-radius: 30px; font-size: 14px; font-weight: 600;
+    border: 1.5px solid var(--gray-400); background: white; color: var(--gray-600);
+    cursor: pointer; transition: all .2s; font-family: inherit;
+  }
+  .resource-tab.active { background: var(--navy); color: white; border-color: var(--navy); }
+  .resource-tab:hover:not(.active) { border-color: var(--navy); color: var(--navy); }
+  .resource-pane { display: none; }
+  .resource-pane.active { display: block; }
+  .resources-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap: 24px; }
+  .resource-card {
+    background: white; border-radius: var(--radius-lg);
+    border: 1.5px solid var(--gray-200); overflow: hidden; transition: all .3s;
+  }
+  .resource-card:hover { border-color: var(--gold); box-shadow: var(--shadow); transform: translateY(-3px); }
+  .resource-card-img {
+    height: 160px; background: linear-gradient(135deg, var(--navy-pale), var(--gold-pale));
+    display: flex; align-items: center; justify-content: center; font-size: 48px;
+    position: relative;
+  }
+  .resource-cat {
+    position: absolute; top: 14px; left: 14px;
+    background: var(--navy); color: white; font-size: 11px; font-weight: 700;
+    padding: 4px 10px; border-radius: 20px; letter-spacing: 1px; text-transform: uppercase;
+  }
+  .resource-body { padding: 22px; }
+  .resource-date { font-size: 12px; color: var(--gray-600); margin-bottom: 8px; }
+  .resource-title { font-size: 16px; font-weight: 700; color: var(--navy); line-height: 1.4; margin-bottom: 10px; }
+  .resource-excerpt { font-size: 13px; color: var(--gray-600); line-height: 1.6; margin-bottom: 16px; }
+  .resource-link { color: var(--gold); font-size: 13px; font-weight: 600; text-decoration: none; }
+  .resource-link:hover { text-decoration: underline; }
+
+  /* ── CONTACT ── */
+  #contact { padding: 90px 5%; background: white; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+  .contact-info { padding-right: 20px; }
+  .contact-items { display: flex; flex-direction: column; gap: 20px; margin-top: 30px; }
+  .contact-item { display: flex; gap: 16px; align-items: flex-start; }
+  .contact-icon {
+    width: 46px; height: 46px; min-width: 46px; border-radius: 10px;
+    background: var(--navy); display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+  }
+  .contact-item-label { font-size: 12px; font-weight: 700; color: var(--gray-600); text-transform: uppercase; letter-spacing: 1px; }
+  .contact-item-value { font-size: 15px; font-weight: 600; color: var(--navy); margin-top: 3px; }
+  .contact-form { background: var(--gray-100); border-radius: var(--radius-lg); padding: 36px; }
+  .form-title { font-size: 20px; font-weight: 700; color: var(--navy); margin-bottom: 22px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-group { margin-bottom: 16px; }
+  .form-label { font-size: 13px; font-weight: 600; color: var(--navy); margin-bottom: 6px; display: block; }
+  .form-input, .form-select, .form-textarea {
+    width: 100%; padding: 11px 14px; border-radius: 8px;
+    border: 1.5px solid var(--gray-400); font-size: 14px; font-family: inherit;
+    color: var(--text); background: white; transition: border-color .2s;
+  }
+  .form-input:focus, .form-select:focus, .form-textarea:focus {
+    outline: none; border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(201,162,39,0.12);
+  }
+  .form-textarea { resize: vertical; min-height: 110px; }
+  .form-submit {
+    width: 100%; padding: 14px; background: var(--navy); color: white;
+    border: none; border-radius: 10px; font-size: 15px; font-weight: 700;
+    cursor: pointer; transition: all .2s; font-family: inherit; margin-top: 4px;
+  }
+  .form-submit:hover { background: var(--gold); transform: translateY(-1px); }
+  .form-success {
+    display: none; text-align: center; padding: 20px;
+    color: #2CA01C; font-weight: 600; font-size: 15px;
+  }
+
+  /* ── FOOTER ── */
+  footer { background: var(--navy); padding: 60px 5% 30px; color: rgba(255,255,255,0.7); }
+  .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; }
+  .footer-logo img { height: 40px; filter: brightness(0) invert(1); margin-bottom: 14px; }
+  .footer-about { font-size: 14px; line-height: 1.7; color: rgba(255,255,255,0.6); }
+  .footer-socials { display: flex; gap: 10px; margin-top: 20px; }
+  .footer-social {
+    width: 36px; height: 36px; border-radius: 8px;
+    background: rgba(255,255,255,0.1); display: flex; align-items: center;
+    justify-content: center; font-size: 16px; cursor: pointer;
+    transition: background .2s; text-decoration: none; color: white;
+  }
+  .footer-social:hover { background: var(--gold); }
+  .footer-col-title { font-size: 13px; font-weight: 700; color: var(--gold-light); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 16px; }
+  .footer-links { display: flex; flex-direction: column; gap: 8px; }
+  .footer-links a { color: rgba(255,255,255,0.6); font-size: 14px; text-decoration: none; transition: color .2s; }
+  .footer-links a:hover { color: var(--gold-light); }
+  .footer-bottom {
+    max-width: 1200px; margin: 40px auto 0;
+    padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1);
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    font-size: 13px; color: rgba(255,255,255,0.4);
+  }
+  .footer-bottom a { color: var(--gold-light); text-decoration: none; }
+
+  /* ── CTA BAND ── */
+  .cta-band {
+    background: linear-gradient(135deg, var(--gold) 0%, #e8c55a 100%);
+    padding: 60px 5%; text-align: center;
+  }
+  .cta-band h2 { font-size: clamp(24px,3.5vw,36px); font-weight: 800; color: var(--navy); margin-bottom: 10px; }
+  .cta-band p { font-size: 16px; color: rgba(26,43,94,0.8); margin-bottom: 28px; }
+  .btn-navy {
+    background: var(--navy); color: white;
+    padding: 14px 32px; border-radius: 10px;
+    font-weight: 700; font-size: 15px; text-decoration: none;
+    transition: all .2s; display: inline-block;
+    border: none; cursor: pointer; font-family: inherit;
+  }
+  .btn-navy:hover { background: #0f1d45; transform: translateY(-2px); box-shadow: 0 8px 30px rgba(26,43,94,0.4); }
+
+  /* ── MODALS ── */
+  .modal-overlay {
+    display: none; position: fixed; inset: 0; z-index: 2000;
+    background: rgba(10,15,40,0.7); backdrop-filter: blur(4px);
+    align-items: center; justify-content: center; padding: 20px;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal-box {
+    background: white; border-radius: var(--radius-lg);
+    max-width: 560px; width: 100%; padding: 40px; position: relative;
+    max-height: 90vh; overflow-y: auto;
+    animation: slideUp .3s ease;
+  }
+  @keyframes slideUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+  .modal-close {
+    position: absolute; top: 16px; right: 16px;
+    width: 32px; height: 32px; border-radius: 50%;
+    background: var(--gray-100); border: none; cursor: pointer;
+    font-size: 18px; display: flex; align-items: center; justify-content: center;
+  }
+  .modal-close:hover { background: var(--gray-200); }
+  .modal-title { font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+  .modal-sub { font-size: 14px; color: var(--gray-600); margin-bottom: 24px; }
+  .modal-body { font-size: 15px; color: var(--gray-800); line-height: 1.7; }
+  .modal-body h4 { color: var(--navy); font-size: 16px; margin: 16px 0 6px; }
+  .modal-body ul { padding-left: 20px; }
+  .modal-body ul li { margin-bottom: 6px; }
+
+  /* ── TOAST ── */
+  .toast {
+    position: fixed; bottom: 30px; right: 30px; z-index: 9999;
+    background: var(--navy); color: white; padding: 14px 22px;
+    border-radius: 12px; font-size: 14px; font-weight: 500;
+    box-shadow: var(--shadow-lg); border-left: 4px solid var(--gold);
+    opacity: 0; transition: opacity .3s; pointer-events: none;
+  }
+  .toast.show { opacity: 1; }
+
+  /* ── BACK TO TOP ── */
+  .back-top {
+    position: fixed; bottom: 30px; left: 30px; z-index: 500;
+    width: 44px; height: 44px; border-radius: 10px;
+    background: var(--navy); color: white;
+    border: none; cursor: pointer; font-size: 18px;
+    display: none; align-items: center; justify-content: center;
+    box-shadow: var(--shadow); transition: all .2s;
+  }
+  .back-top.visible { display: flex; }
+  .back-top:hover { background: var(--gold); transform: translateY(-2px); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    .hero-card { display: none; }
+    .about-grid { grid-template-columns: 1fr; }
+    .about-visual::after { display: none; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .process-steps::before { display: none; }
+  }
+  @media (max-width: 600px) {
+    .hero-stats { flex-wrap: wrap; gap: 20px; }
+    .form-row { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .trust-divider { display: none; }
+    .resource-tabs { flex-wrap: wrap; }
+  }
+
+
+
+  /* Smooth fade-in for sections */
+  .fade-in { opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <svg width="240" height="72" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg" style="height:46px;width:auto;display:block;">
+        <path d="M 30,14 C 30,14 82,14 82,42 C 82,70 30,70 30,70" fill="none" stroke="#C9A047" stroke-width="13" stroke-linecap="round"/>
+        <path d="M 30,14 L 30,70 C 30,88 46,96 62,84" fill="none" stroke="#C9A047" stroke-width="13" stroke-linecap="round"/>
+        <text x="98" y="67" font-family="Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="3" fill="#0F2557">OCKET</text>
+        <line x1="98" y1="80" x2="354" y2="80" stroke="#C9A047" stroke-width="1.5"/>
+        <text x="99" y="97" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.8" fill="#C9A047">ACCOUNTING  &amp;  BOOKKEEPING</text>
+      </svg>
+    </a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#services">Services</a>
+      <div class="dropdown">
+        <button class="dropdown-trigger">Resources ▾</button>
+        <div class="dropdown-menu">
+          <a href="#resources" onclick="switchTab('blogs')">Blog</a>
+          <a href="#resources" onclick="switchTab('cases')">Case Studies</a>
+        </div>
+      </div>
+      <a href="#contact">Contact Us</a>
+      <a href="#contact" class="nav-cta">Get Started Free</a>
+    </div>
+    <div class="hamburger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#home" onclick="toggleMobile()">Home</a>
+  <a href="#about" onclick="toggleMobile()">About Us</a>
+  <a href="#services" onclick="toggleMobile()">Services</a>
+  <a href="#resources" onclick="switchTab('blogs');toggleMobile()">Blog</a>
+  <a href="#resources" onclick="switchTab('cases');toggleMobile()">Case Studies</a>
+  <a href="#contact" onclick="toggleMobile()">Contact Us</a>
+  <a href="#contact" onclick="toggleMobile()" class="m-cta">Get Started Free →</a>
+  
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">Trusted by US CPAs &amp; Accountants</div>
+      <h1 class="hero-title">
+        Your <span>Back-Office</span><br>Accounting Partner,<br>Remotely Reliable.
+      </h1>
+      <p class="hero-desc">
+        Docket Accounting delivers expert bookkeeping &amp; accounting support to US CPA firms and independent accountants — from daily transactions to year-end closings, all handled remotely with precision and speed.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Schedule Free Consultation</a>
+        <a href="#services" class="btn-outline-white">Explore Services</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">1+</div>
+          <div class="hero-stat-label">CPA Firms Served</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">94%</div>
+          <div class="hero-stat-label">Accuracy Rate</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">1+</div>
+          <div class="hero-stat-label">Years Experience</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">48hr</div>
+          <div class="hero-stat-label">Avg Turnaround</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-title">Our Core Services</div>
+      <div>
+        <span class="service-pill">Books Clean-Up</span>
+        <span class="service-pill">Bank Reconciliation</span>
+        <span class="service-pill">Credit Card Posting</span>
+        <span class="service-pill">Accounts Receivable</span>
+        <span class="service-pill">Accounts Payable</span>
+        <span class="service-pill">Monthly Closing</span>
+        <span class="service-pill">Quarterly Closing</span>
+        <span class="service-pill">Year-End Closing</span>
+        <span class="service-pill">Data Entry</span>
+        <span class="service-pill">1099 Filings</span>
+        <span class="service-pill">Payroll Support</span>
+        <span class="service-pill">Financial Reports</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+      <span>100% Confidential &amp; Secure</span>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+      <span>Fast Turnaround – 24–48 hrs</span>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+      <span>US GAAP Compliant</span>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+      <span>Dedicated Account Manager</span>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.72a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      <span>No Long-Term Contract Required</span>
+    </div>
+  </div>
+</div>
+
+<!-- SOFTWARE EXPERTISE -->
+<section id="software">
+  <div class="container">
+    <div class="software-header fade-in visible">
+      <div class="section-label">Software Expertise</div>
+      <h2 class="section-title">We Work With Your Preferred Accounting Software</h2>
+      <p class="section-sub">Certified and experienced across all major cloud accounting platforms used by US CPAs.</p>
+    </div>
+    <div class="software-grid">
+      <div class="software-card fade-in visible">
+        <div class="sw-logo qb">QB</div>
+        <div class="sw-name">QuickBooks</div>
+        <div class="sw-badge">Certified Expert</div>
+        <div class="sw-desc">QuickBooks Online &amp; Desktop — full setup, clean-up, reconciliation, and reporting.</div>
+      </div>
+      <div class="software-card fade-in visible">
+        <div class="sw-logo xero">Xero</div>
+        <div class="sw-name">Xero</div>
+        <div class="sw-badge">Certified Advisor</div>
+        <div class="sw-desc">Xero Certified Advisor with expertise in bank feeds, invoicing, and financial statements.</div>
+      </div>
+      <div class="software-card fade-in visible">
+        <div class="sw-logo zoho">Z</div>
+        <div class="sw-name">Zoho Books</div>
+        <div class="sw-badge">Proficient</div>
+        <div class="sw-desc">Full Zoho Books management including automation, reconciliation, and GST/tax compliance.</div>
+      </div>
+      <div class="software-card fade-in visible">
+        <div class="sw-logo fresh">F</div>
+        <div class="sw-name">FreshBooks</div>
+        <div class="sw-badge">Proficient</div>
+        <div class="sw-desc">Invoice management, expense tracking, and financial reporting in FreshBooks.</div>
+      </div>
+      <div class="software-card fade-in visible">
+        <div class="sw-logo sage">S</div>
+        <div class="sw-name">Sage</div>
+        <div class="sw-badge">Proficient</div>
+        <div class="sw-desc">Sage 50, Sage 100, and Sage Intacct bookkeeping support for mid-size CPA clients.</div>
+      </div>
+      <div class="software-card fade-in visible">
+        <div class="sw-logo wave">W</div>
+        <div class="sw-name">Wave</div>
+        <div class="sw-badge">Proficient</div>
+        <div class="sw-desc">Wave accounting support for freelancers and small businesses under CPA oversight.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="services-header fade-in visible">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Comprehensive Accounting &amp; Bookkeeping Services</h2>
+      <div class="gold-line"></div>
+      <p class="section-sub">End-to-end back-office support so your CPA firm can focus on growth and client advisory.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid">
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Books Clean-Up&quot;,&quot;desc&quot;:&quot;Catch-up and clean-up of messy or outdated books. We reconcile, categorize, and organize from scratch — ready for tax season.&quot;,&quot;tag&quot;:&quot;Most Requested&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M3 3l18 18"/><path d="M6 6L5 5a1 1 0 0 0-1.41 1.41l1 1"/><path d="M12 3v1M17 8h1M3 12h1M12 21v1M21 12h-1M17 17l1 1M7 17l-1 1"/></svg></div>
+      <div class="service-name">Books Clean-Up</div>
+      <div class="service-desc">Catch-up and clean-up of messy or outdated books. We reconcile, categorize, and organize from scratch — ready for tax season.</div>
+      <div class="service-tag">Most Requested</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Bank &amp; CC Reconciliation&quot;,&quot;desc&quot;:&quot;Monthly reconciliation of all bank accounts and credit cards against your accounting software. Spot discrepancies before they become problems.&quot;,&quot;tag&quot;:&quot;Core Service&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></div>
+      <div class="service-name">Bank &amp; CC Reconciliation</div>
+      <div class="service-desc">Monthly reconciliation of all bank accounts and credit cards against your accounting software. Spot discrepancies before they become problems.</div>
+      <div class="service-tag">Core Service</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Accounts Receivable (AR)&quot;,&quot;desc&quot;:&quot;Invoice creation, customer payment tracking, aging reports, and follow-up management to keep your cash flow healthy.&quot;,&quot;tag&quot;:&quot;Core Service&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
+      <div class="service-name">Accounts Receivable (AR)</div>
+      <div class="service-desc">Invoice creation, customer payment tracking, aging reports, and follow-up management to keep your cash flow healthy.</div>
+      <div class="service-tag">Core Service</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Accounts Payable (AP)&quot;,&quot;desc&quot;:&quot;Vendor bill entry, payment scheduling, approval workflows, and aging AP reports for your CPA clients.&quot;,&quot;tag&quot;:&quot;Core Service&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+      <div class="service-name">Accounts Payable (AP)</div>
+      <div class="service-desc">Vendor bill entry, payment scheduling, approval workflows, and aging AP reports for your CPA clients.</div>
+      <div class="service-tag">Core Service</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Monthly Closing&quot;,&quot;desc&quot;:&quot;Full month-end close process — journal entries, accruals, prepayments, reconciliations, and P&amp;L review.&quot;,&quot;tag&quot;:&quot;Popular&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+      <div class="service-name">Monthly Closing</div>
+      <div class="service-desc">Full month-end close process — journal entries, accruals, prepayments, reconciliations, and P&amp;L review.</div>
+      <div class="service-tag">Popular</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Quarterly Closing&quot;,&quot;desc&quot;:&quot;Comprehensive quarterly financial close with variance analysis and management reports for your clients.&quot;,&quot;tag&quot;:&quot;Popular&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+      <div class="service-name">Quarterly Closing</div>
+      <div class="service-desc">Comprehensive quarterly financial close with variance analysis and management reports for your clients.</div>
+      <div class="service-tag">Popular</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Year-End Closing&quot;,&quot;desc&quot;:&quot;Complete year-end bookkeeping package — trial balance, adjusting entries, depreciation schedules, and tax-ready financials.&quot;,&quot;tag&quot;:&quot;Tax Season&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="8 15 10 17 16 12"/></svg></div>
+      <div class="service-name">Year-End Closing</div>
+      <div class="service-desc">Complete year-end bookkeeping package — trial balance, adjusting entries, depreciation schedules, and tax-ready financials.</div>
+      <div class="service-tag">Tax Season</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Data Entry &amp; Posting&quot;,&quot;desc&quot;:&quot;Accurate bank, credit card, and expense posting into QuickBooks, Xero, Zoho, or any other platform you use.&quot;,&quot;tag&quot;:&quot;Core Service&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><rect x="2" y="6" width="20" height="12" rx="2"/><line x1="6" y1="10" x2="6" y2="10"/><line x1="10" y1="10" x2="10" y2="10"/><line x1="14" y1="10" x2="14" y2="10"/><line x1="18" y1="10" x2="18" y2="10"/><line x1="8" y1="14" x2="16" y2="14"/></svg></div>
+      <div class="service-name">Data Entry &amp; Posting</div>
+      <div class="service-desc">Accurate bank, credit card, and expense posting into QuickBooks, Xero, Zoho, or any other platform you use.</div>
+      <div class="service-tag">Core Service</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;1099 Filings Support&quot;,&quot;desc&quot;:&quot;Preparation and filing assistance for 1099-NEC and 1099-MISC forms — vendor tracking, W-9 collection, and IRS-ready output.&quot;,&quot;tag&quot;:&quot;Tax Season&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+      <div class="service-name">1099 Filings Support</div>
+      <div class="service-desc">Preparation and filing assistance for 1099-NEC and 1099-MISC forms — vendor tracking, W-9 collection, and IRS-ready output.</div>
+      <div class="service-tag">Tax Season</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Payroll Bookkeeping&quot;,&quot;desc&quot;:&quot;Payroll journal entry posting, payroll tax reconciliation, and payroll liability tracking — we work alongside your payroll provider.&quot;,&quot;tag&quot;:&quot;Add-On&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+      <div class="service-name">Payroll Bookkeeping</div>
+      <div class="service-desc">Payroll journal entry posting, payroll tax reconciliation, and payroll liability tracking — we work alongside your payroll provider.</div>
+      <div class="service-tag">Add-On</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Financial Reporting&quot;,&quot;desc&quot;:&quot;Custom financial statements, cash flow reports, and management dashboards — ready to present to your clients.&quot;,&quot;tag&quot;:&quot;Add-On&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+      <div class="service-name">Financial Reporting</div>
+      <div class="service-desc">Custom financial statements, cash flow reports, and management dashboards — ready to present to your clients.</div>
+      <div class="service-tag">Add-On</div>
+    </div>
+  
+    <div class="service-card fade-in visible" onclick="openServiceModal({&quot;icon&quot;:&quot;&quot;,&quot;name&quot;:&quot;Audit Support&quot;,&quot;desc&quot;:&quot;Transaction verification, supporting document organization, and audit trail preparation to keep your clients audit-ready.&quot;,&quot;tag&quot;:&quot;Specialized&quot;})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+      <div class="service-name">Audit Support</div>
+      <div class="service-desc">Transaction verification, supporting document organization, and audit trail preparation to keep your clients audit-ready.</div>
+      <div class="service-tag">Specialized</div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual fade-in visible">
+        <div class="about-stat-grid">
+          <div class="about-stat-card">
+            <div class="about-num">1+</div>
+            <div class="about-num-label">CPA Firms Served</div>
+          </div>
+          <div class="about-stat-card">
+            <div class="about-num">94%</div>
+            <div class="about-num-label">Accuracy Rate</div>
+          </div>
+          <div class="about-stat-card">
+            <div class="about-num">1+</div>
+            <div class="about-num-label">Years in Operation</div>
+          </div>
+          <div class="about-stat-card">
+            <div class="about-num">6</div>
+            <div class="about-num-label">Software Platforms</div>
+          </div>
+        </div>
+        <div class="about-quote">
+        </div>
+      </div>
+      <div class="fade-in visible">
+        <div class="section-label">About Us</div>
+        <h2 class="section-title" id="aboutTitle">Remote Back-Office Experts Dedicated to US CPAs</h2>
+        <div class="gold-line"></div>
+        <p class="section-sub" id="aboutDesc">
+          Docket Accounting &amp; Bookkeeping is a specialized remote service provider built exclusively to support US CPA firms and independent accountants. We handle the time-consuming back-office work so you can focus on high-value client advisory and business growth.
+        </p>
+        <div class="why-items">
+          <div class="why-item">
+            <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+            <div>
+              <div class="why-item-title">CPA-Focused Expertise</div>
+              <div class="why-item-desc">Our team understands CPA workflows, US GAAP standards, and tax-season timelines — no learning curve.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+            <div>
+              <div class="why-item-title">Confidential &amp; Secure</div>
+              <div class="why-item-desc">Strict NDAs, encrypted file transfers, and role-based access to protect your client data at all times.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <div>
+              <div class="why-item-title">Fast &amp; Scalable</div>
+              <div class="why-item-desc">Scale up during tax season and scale down in quiet months — flexible engagement models with no contracts.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+            <div>
+              <div class="why-item-title">Cost-Effective</div>
+              <div class="why-item-desc">Up to 60% savings vs. in-house hiring. No benefits, training costs, or office space required.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="process-header fade-in visible">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Getting Started Is Simple</h2>
+      <p class="section-sub">Four steps to a fully managed back-office — up and running in as little as 48 hours.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step fade-in visible">
+        <div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A047" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.72a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div class="step-title">Free Consultation</div>
+        <div class="step-desc">Tell us your needs, software, volume, and current pain points.</div>
+      </div>
+      <div class="process-step fade-in visible">
+        <div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A047" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="2"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="12" y2="16"/></svg></div>
+        <div class="step-title">Scope &amp; Proposal</div>
+        <div class="step-desc">We send a custom scope of work with transparent pricing within 24 hours.</div>
+      </div>
+      <div class="process-step fade-in visible">
+        <div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A047" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <div class="step-title">Onboarding</div>
+        <div class="step-desc">Access your software, assign a dedicated manager, and begin work.</div>
+      </div>
+      <div class="process-step fade-in visible">
+        <div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A047" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+        <div class="step-title">Ongoing Delivery</div>
+        <div class="step-desc">Regular updates, quality reviews, and seamless communication throughout.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section id="resources">
+  <div class="container">
+    <div class="resources-header fade-in visible">
+      <div class="section-label">Resources</div>
+      <h2 class="section-title">Insights &amp; Case Studies</h2>
+      <div class="gold-line"></div>
+      <p class="section-sub">Expert knowledge for US CPAs — practical guides, real-world case studies, and industry updates.</p>
+    </div>
+    <div class="resource-tabs">
+      <button class="resource-tab active" onclick="switchTab('blogs')">Blog Articles</button>
+      <button class="resource-tab" onclick="switchTab('cases')">Case Studies</button>
+    </div>
+    <div class="resource-pane active" id="blogs-pane">
+      <div class="resources-grid" id="blogsGrid">
+    <div class="resource-card">
+      <div class="resource-card-img" style="background:linear-gradient(135deg,#1a2b5e,#2d4080)"><div class="resource-cat">Bookkeeping Tips</div></div>
+      <div class="resource-body">
+        <div class="resource-date">June 10, 2025</div>
+        <div class="resource-title">Why Your CPA Firm Needs a Remote Bookkeeping Partner in 2025</div>
+        <div class="resource-excerpt">With growing client demands and a shortage of accounting talent, CPA firms are increasingly turning to remote back-office support to scale without adding headcount.</div>
+        <a class="resource-link" onclick="openResourceModal('Why Your CPA Firm Needs a Remote Bookkeeping Partner in 2025','Bookkeeping Tips','June 10, 2025','With growing client demands and a shortage of accounting talent, CPA firms are increasingly turning to remote back-office support to scale without adding headcount.')">Read More →</a>
+      </div>
+    </div>
+  
+    <div class="resource-card">
+      <div class="resource-card-img" style="background:linear-gradient(135deg,#0f1d45,#1a3070)"><div class="resource-cat">Industry Insight</div></div>
+      <div class="resource-body">
+        <div class="resource-date">May 22, 2025</div>
+        <div class="resource-title">QuickBooks vs Xero: Which Is Better for US CPA Firms?</div>
+        <div class="resource-excerpt">We break down the key differences between QuickBooks Online and Xero for CPA firm workflows — including cost, features, and integration options.</div>
+        <a class="resource-link" onclick="openResourceModal('QuickBooks vs Xero: Which Is Better for US CPA Firms?','Industry Insight','May 22, 2025','We break down the key differences between QuickBooks Online and Xero for CPA firm workflows — including cost, features, and integration options.')">Read More →</a>
+      </div>
+    </div>
+  
+    <div class="resource-card">
+      <div class="resource-card-img" style="background:linear-gradient(135deg,#1a2b5e,#c9a227)"><div class="resource-cat">Tax Season</div></div>
+      <div class="resource-body">
+        <div class="resource-date">April 5, 2025</div>
+        <div class="resource-title">Month-End Close Checklist: 12 Steps Every CPA Should Follow</div>
+        <div class="resource-excerpt">A clean, consistent month-end close process is the foundation of accurate financial reporting. Here's our 12-step checklist for CPA teams.</div>
+        <a class="resource-link" onclick="openResourceModal('Month-End Close Checklist: 12 Steps Every CPA Should Follow','Tax Season','April 5, 2025','A clean, consistent month-end close process is the foundation of accurate financial reporting. Here\'s our 12-step checklist for CPA teams.')">Read More →</a>
+      </div>
+    </div>
+  </div>
+    </div>
+    <div class="resource-pane" id="cases-pane">
+      <div class="resources-grid" id="casesGrid">
+    <div class="resource-card">
+      <div class="resource-card-img" style="background:linear-gradient(135deg,#0f1d45,#2d4080)"><div class="resource-cat">Case Study</div></div>
+      <div class="resource-body">
+        <div class="resource-date">May 2025</div>
+        <div class="resource-title">How a Texas CPA Firm Reduced Backlog by 80% in 30 Days</div>
+        <div class="resource-excerpt">A 3-partner CPA firm came to us with 18 months of unreconciled books. Learn how we turned it around in under 30 days using our clean-up methodology.</div>
+        <a class="resource-link" onclick="openResourceModal('How a Texas CPA Firm Reduced Backlog by 80% in 30 Days','Case Study','May 2025','A 3-partner CPA firm came to us with 18 months of unreconciled books. Learn how we turned it around in under 30 days using our clean-up methodology.')">Read Full Study →</a>
+      </div>
+    </div>
+  
+    <div class="resource-card">
+      <div class="resource-card-img" style="background:linear-gradient(135deg,#1a2b5e,#0f1d45)"><div class="resource-cat">Case Study</div></div>
+      <div class="resource-body">
+        <div class="resource-date">March 2025</div>
+        <div class="resource-title">Scaling a New York Accounting Practice with Remote Bookkeeping</div>
+        <div class="resource-excerpt">When a New York-based CPA onboarded 12 new clients in one quarter, our team stepped in to handle all bookkeeping — with zero disruption to existing clients.</div>
+        <a class="resource-link" onclick="openResourceModal('Scaling a New York Accounting Practice with Remote Bookkeeping','Case Study','March 2025','When a New York-based CPA onboarded 12 new clients in one quarter, our team stepped in to handle all bookkeeping — with zero disruption to existing clients.')">Read Full Study →</a>
+      </div>
+    </div>
+  
+    <div class="resource-card">
+      <div class="resource-card-img" style="background:linear-gradient(135deg,#1a3070,#c9a227)"><div class="resource-cat">Case Study</div></div>
+      <div class="resource-body">
+        <div class="resource-date">January 2025</div>
+        <div class="resource-title">1099 Filing Season: Processing 500+ Contractors for a Multi-State CPA</div>
+        <div class="resource-excerpt">A multi-state CPA firm needed to file 1099s for 500+ contractors across 10 states. We completed the project accurately in just 4 business days.</div>
+        <a class="resource-link" onclick="openResourceModal('1099 Filing Season: Processing 500+ Contractors for a Multi-State CPA','Case Study','January 2025','A multi-state CPA firm needed to file 1099s for 500+ contractors across 10 states. We completed the project accurately in just 4 business days.')">Read Full Study →</a>
+      </div>
+    </div>
+  </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <h2>Ready to Lighten Your Workload?</h2>
+  <p>Join 100+ US CPA firms that trust Docket Accounting for reliable back-office support.</p>
+  <a href="#contact" class="btn-navy">Schedule Your Free 30-Min Call →</a>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info fade-in visible">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's Talk About Your Needs</h2>
+        <div class="gold-line"></div>
+        <p class="section-sub">Whether you need a one-time clean-up or ongoing monthly support, we'll find the right fit. No obligation, no commitment required for the initial call.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div>
+              <div class="contact-item-label">Email Us</div>
+              <div class="contact-item-value">info@docketbooks.in</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.72a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div>
+              <div class="contact-item-label">Call / WhatsApp</div>
+              <div class="contact-item-value">+91 76008 52309</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div>
+              <div class="contact-item-label">Working Hours</div>
+              <div class="contact-item-value">Mon–Fri: 9 AM – 6 PM EST</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <div>
+              <div class="contact-item-label">Service Coverage</div>
+              <div class="contact-item-value">All 50 US States — 100% Remote</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form fade-in visible">
+        <div class="form-title">Send Us a Message</div>
+        <div id="formSuccess" class="form-success">
+          ✓ Message sent! We'll be in touch within 24 hours.
+        </div>
+        <div id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">First Name *</label>
+              <input type="text" class="form-input" placeholder="fist Name" id="fname">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Last Name *</label>
+              <input type="text" class="form-input" placeholder="Last Name" id="lname">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address *</label>
+            <input type="email" class="form-input" placeholder=" " id="email">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-input" placeholder=" " id="phone">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Service Interested In</label>
+            <select class="form-select" id="service">
+              <option value="">Select a service…</option>
+              <option>Books Clean-Up</option>
+              <option>Bank Reconciliation</option>
+              <option>Accounts Receivable / Payable</option>
+              <option>Monthly / Quarterly Closing</option>
+              <option>Year-End Closing</option>
+              <option>1099 Filings</option>
+              <option>Data Entry &amp; Posting</option>
+              <option>Payroll Support</option>
+              <option>Full Back-Office Package</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message</label>
+            <textarea class="form-textarea" placeholder="Tell us about your firm's size, current software, and what you need…" id="message"></textarea>
+          </div>
+          <button class="form-submit" onclick="submitForm()">Send Message →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">
+        <svg width="200" height="62" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg" style="height:40px;width:auto;display:block;margin-bottom:14px;">
+          <path d="M 30,14 C 30,14 82,14 82,42 C 82,70 30,70 30,70" fill="none" stroke="#C9A047" stroke-width="13" stroke-linecap="round"/>
+          <path d="M 30,14 L 30,70 C 30,88 46,96 62,84" fill="none" stroke="#C9A047" stroke-width="13" stroke-linecap="round"/>
+          <text x="98" y="67" font-family="Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="3" fill="#ffffff">OCKET</text>
+          <line x1="98" y1="80" x2="354" y2="80" stroke="#C9A047" stroke-width="1.5"/>
+          <text x="99" y="97" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.8" fill="#C9A047">ACCOUNTING  &amp;  BOOKKEEPING</text>
+        </svg>
+      </div>
+      <p class="footer-about">Remote accounting &amp; bookkeeping support for US CPA firms and independent accountants. Expert, accurate, and always on time.</p>
+      <div class="footer-socials">
+        <a class="footer-social" href="#" title="LinkedIn">in</a>
+        <a class="footer-social" href="#" title="Twitter">𝕏</a>
+        <a class="footer-social" href="#" title="Facebook">f</a>
+        <a class="footer-social" href="#" title="YouTube">▶</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <div class="footer-links">
+        <a href="#services">Books Clean-Up</a>
+        <a href="#services">Bank Reconciliation</a>
+        <a href="#services">AR / AP Management</a>
+        <a href="#services">Monthly Closing</a>
+        <a href="#services">Year-End Closing</a>
+        <a href="#services">1099 Filings</a>
+        <a href="#services">Data Entry</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Company</div>
+      <div class="footer-links">
+        <a href="#about">About Us</a>
+        <a href="#process">How It Works</a>
+        <a href="#resources" onclick="switchTab('blogs')">Blog</a>
+        <a href="#resources" onclick="switchTab('cases')">Case Studies</a>
+        <a href="#contact">Contact Us</a>
+        
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Software</div>
+      <div class="footer-links">
+        <a href="#software">QuickBooks Expert</a>
+        <a href="#software">Xero Advisor</a>
+        <a href="#software">Zoho Books</a>
+        <a href="#software">FreshBooks</a>
+        <a href="#software">Sage</a>
+        <a href="#software">Wave</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Docket Accounting &amp; Bookkeeping. All rights reserved.</span>
+    <span>
+      <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+      <a href="#">Terms of Service</a> &nbsp;·&nbsp;
+      <a href="#">NDA &amp; Confidentiality</a>
+    </span>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-title" id="modalTitle"></div>
+    <div class="modal-sub" id="modalSub"></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+const DEFAULT_SERVICES = [
+  { icon:'🧹', name:'Books Clean-Up', desc:'Catch-up and clean-up of messy or outdated books. We reconcile, categorize, and organize from scratch — ready for tax season.', tag:'Most Requested' },
+  { icon:'🏦', name:'Bank & CC Reconciliation', desc:'Monthly reconciliation of all bank accounts and credit cards against your accounting software. Spot discrepancies before they become problems.', tag:'Core Service' },
+  { icon:'📥', name:'Accounts Receivable (AR)', desc:'Invoice creation, customer payment tracking, aging reports, and follow-up management to keep your cash flow healthy.', tag:'Core Service' },
+  { icon:'📤', name:'Accounts Payable (AP)', desc:'Vendor bill entry, payment scheduling, approval workflows, and aging AP reports for your CPA clients.', tag:'Core Service' },
+  { icon:'📅', name:'Monthly Closing', desc:'Full month-end close process — journal entries, accruals, prepayments, reconciliations, and P&L review.', tag:'Popular' },
+  { icon:'📊', name:'Quarterly Closing', desc:'Comprehensive quarterly financial close with variance analysis and management reports for your clients.', tag:'Popular' },
+  { icon:'📆', name:'Year-End Closing', desc:'Complete year-end bookkeeping package — trial balance, adjusting entries, depreciation schedules, and tax-ready financials.', tag:'Tax Season' },
+  { icon:'⌨️', name:'Data Entry & Posting', desc:'Accurate bank, credit card, and expense posting into QuickBooks, Xero, Zoho, or any other platform you use.', tag:'Core Service' },
+  { icon:'📝', name:'1099 Filings Support', desc:'Preparation and filing assistance for 1099-NEC and 1099-MISC forms — vendor tracking, W-9 collection, and IRS-ready output.', tag:'Tax Season' },
+  { icon:'💰', name:'Payroll Bookkeeping', desc:'Payroll journal entry posting, payroll tax reconciliation, and payroll liability tracking — we work alongside your payroll provider.', tag:'Add-On' },
+  { icon:'📈', name:'Financial Reporting', desc:'Custom financial statements, cash flow reports, and management dashboards — ready to present to your clients.', tag:'Add-On' },
+  { icon:'🔍', name:'Audit Support', desc:'Transaction verification, supporting document organization, and audit trail preparation to keep your clients audit-ready.', tag:'Specialized' },
+];
+
+const DEFAULT_BLOGS = [
+  { emoji:'', cat:'Bookkeeping Tips', date:'June 10, 2025', title:'Why Your CPA Firm Needs a Remote Bookkeeping Partner in 2025', excerpt:'With growing client demands and a shortage of accounting talent, CPA firms are increasingly turning to remote back-office support to scale without adding headcount.' },
+  { emoji:'', cat:'Industry Insight', date:'May 22, 2025', title:'QuickBooks vs Xero: Which Is Better for US CPA Firms?', excerpt:'We break down the key differences between QuickBooks Online and Xero for CPA firm workflows — including cost, features, and integration options.' },
+  { emoji:'', cat:'Tax Season', date:'April 5, 2025', title:'Month-End Close Checklist: 12 Steps Every CPA Should Follow', excerpt:'A clean, consistent month-end close process is the foundation of accurate financial reporting. Here\'s our 12-step checklist for CPA teams.' },
+];
+
+const DEFAULT_CASES = [
+  { emoji:'', cat:'Case Study', date:'May 2025', title:'How a Texas CPA Firm Reduced Backlog by 80% in 30 Days', excerpt:'A 3-partner CPA firm came to us with 18 months of unreconciled books. Learn how we turned it around in under 30 days using our clean-up methodology.' },
+  { emoji:'', cat:'Case Study', date:'March 2025', title:'Scaling a New York Accounting Practice with Remote Bookkeeping', excerpt:'When a New York-based CPA onboarded 12 new clients in one quarter, our team stepped in to handle all bookkeeping — with zero disruption to existing clients.' },
+  { emoji:'', cat:'Case Study', date:'January 2025', title:'1099 Filing Season: Processing 500+ Contractors for a Multi-State CPA', excerpt:'A multi-state CPA firm needed to file 1099s for 500+ contractors across 10 states. We completed the project accurately in just 4 business days.' },
+];
+
+function getServices() {
+  try { return JSON.parse(localStorage.getItem('Docket_services')) || DEFAULT_SERVICES; } catch { return DEFAULT_SERVICES; }
+}
+function getBlogs() {
+  try { return JSON.parse(localStorage.getItem('Docket_blogs')) || DEFAULT_BLOGS; } catch { return DEFAULT_BLOGS; }
+}
+function getCases() {
+  try { return JSON.parse(localStorage.getItem('Docket_cases')) || DEFAULT_CASES; } catch { return DEFAULT_CASES; }
+}
+function getAbout() {
+  try { return JSON.parse(localStorage.getItem('Docket_about')) || {}; } catch { return {}; }
+}
+
+function renderServices() {
+  const services = getServices();
+  const grid = document.getElementById('servicesGrid');
+  grid.innerHTML = services.map(s => `
+    <div class="service-card fade-in" onclick="openServiceModal(${JSON.stringify(s).replace(/"/g,'&quot;')})">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2b5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+      <div class="service-name">${s.name}</div>
+      <div class="service-desc">${s.desc}</div>
+      <div class="service-tag">${s.tag}</div>
+    </div>
+  `).join('');
+  observeFadeIns();
+}
+
+function renderBlogs() {
+  const blogs = getBlogs();
+  document.getElementById('blogsGrid').innerHTML = blogs.map(b => `
+    <div class="resource-card">
+      <div class="resource-card-img" style="background:linear-gradient(135deg,#1a2b5e,#2d4080)"><div class="resource-cat">${b.cat}</div></div>
+      <div class="resource-body">
+        <div class="resource-date">📅 ${b.date}</div>
+        <div class="resource-title">${b.title}</div>
+        <div class="resource-excerpt">${b.excerpt}</div>
+        <a class="resource-link" onclick="openResourceModal('${b.title.replace(/'/g,"\\'")}','${b.cat}','${b.date}','${b.excerpt.replace(/'/g,"\\'")}')">Read More →</a>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderCases() {
+  const cases = getCases();
+  document.getElementById('casesGrid').innerHTML = cases.map(c => `
+    <div class="resource-card">
+      <div class="resource-card-img" style="background:linear-gradient(135deg,#0f1d45,#c9a227)"><div class="resource-cat">${c.cat}</div></div>
+      <div class="resource-body">
+        <div class="resource-date">📅 ${c.date}</div>
+        <div class="resource-title">${c.title}</div>
+        <div class="resource-excerpt">${c.excerpt}</div>
+        <a class="resource-link" onclick="openResourceModal('${c.title.replace(/'/g,"\\'")}','${c.cat}','${c.date}','${c.excerpt.replace(/'/g,"\\'")}')">Read Full Study →</a>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderAbout() {
+  const about = getAbout();
+  if (about.title) document.getElementById('aboutTitle').textContent = about.title;
+  if (about.desc) document.getElementById('aboutDesc').textContent = about.desc;
+}
+
+function switchTab(tab) {
+  document.querySelectorAll('.resource-tab').forEach((t,i) => {
+    t.classList.toggle('active', (i===0&&tab==='blogs')||(i===1&&tab==='cases'));
+  });
+  document.getElementById('blogs-pane').classList.toggle('active', tab==='blogs');
+  document.getElementById('cases-pane').classList.toggle('active', tab==='cases');
+}
+
+function openServiceModal(s) {
+  document.getElementById('modalTitle').textContent = s.name;
+  document.getElementById('modalSub').textContent = s.tag;
+  document.getElementById('modalBody').innerHTML = `
+    <p>${s.desc}</p>
+    <h4>What's Included:</h4>
+    <ul>
+      <li>Dedicated account manager assigned to your firm</li>
+      <li>Secure access via your existing software login</li>
+      <li>Regular progress updates and quality checks</li>
+      <li>Final deliverables reviewed and CPA-ready</li>
+      <li>Fast turnaround — typically 24–72 hours</li>
+    </ul>
+    <h4>Pricing:</h4>
+    <p>Flexible pricing based on volume, complexity, and frequency. <a href="#contact" onclick="closeModal()">Contact us</a> for a custom quote.</p>
+    <br>
+    <a href="#contact" onclick="closeModal()" style="background:var(--navy);color:white;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block">Get a Quote →</a>
+  `;
+  document.getElementById('modalOverlay').classList.add('open');
+}
+
+function openResourceModal(title, cat, date, excerpt) {
+  document.getElementById('modalTitle').textContent = title;
+  document.getElementById('modalSub').textContent = cat + ' · ' + date;
+  document.getElementById('modalBody').innerHTML = `<p>${excerpt}</p><p style="color:var(--gray-600);margin-top:12px">Full article available. <a href="#contact" onclick="closeModal()">Contact us</a> to receive our complete resource library.</p>`;
+  document.getElementById('modalOverlay').classList.add('open');
+}
+
+function closeModal(e) {
+  if (!e || e.target === document.getElementById('modalOverlay')) {
+    document.getElementById('modalOverlay').classList.remove('open');
+  }
+}
+
+function submitForm() {
+  const f = document.getElementById('fname').value;
+  const e = document.getElementById('email').value;
+  if (!f || !e) { showToast('Please fill in required fields.'); return; }
+  document.getElementById('contactForm').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
+  showToast('Message sent! We\'ll be in touch within 24 hours. ✅');
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3500);
+}
+
+function toggleMobile() {
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+
+window.addEventListener('scroll', () => {
+  document.getElementById('backTop').classList.toggle('visible', window.scrollY > 400);
+});
+
+function observeFadeIns() {
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderServices();
+  renderBlogs();
+  renderCases();
+  renderAbout();
+  observeFadeIns();
+});
+</script>
+
+
+</body></html>
